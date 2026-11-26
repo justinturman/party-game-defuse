@@ -1,0 +1,9 @@
+{
+  "id": "defuse",
+  "name": "Defuse",
+  "category": "Party Games",
+  "description": "A bomb is ticking. Everyone holds a piece of the puzzle, so talk fast!",
+  "summary": "The TV shows the bomb's timer, strikes and serial number. Each player's phone holds part of the puzzle: some phones have modules to operate (wires, symbols, memory, passwords and signals), while other phones hold the manual pages that explain how to solve them. Nobody can defuse their own module alone, so describe what you see, listen, and defuse every module before time runs out. Every game is generated from scratch, and the same players play again with a harder bomb after each win.",
+  "thumbnail": "thumbnail.jpg",
+  "color": "#c62828"
+}
